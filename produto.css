@@ -1,0 +1,138 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(180deg, #000 0%, #2c2c2c 100%);
+  color: #ddd;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+header {
+  background-color: #455457;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  background-color: #d32f2f;
+  color: white;
+  font-weight: bold;
+  padding: 8px 15px;
+  font-size: 1.2rem;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #ddd;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.search-container input {
+  border-radius: 20px;
+  border: none;
+  padding: 6px 15px;
+  width: 160px;
+  transition: width 0.3s ease;
+}
+
+.search-container button {
+  border: none;
+  background: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #222;
+}
+
+.search-container button:hover {
+  color: #d32f2f;
+}
+
+/* Produto */
+.produto {
+  flex: 1;
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.produto-imagem img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 12px;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.produto-info h1 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.produto-info .descricao {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.produto-info .preco {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #4caf50;
+  margin-bottom: 25px;
+}
+
+button.comprar {
+  background-color: #d32f2f;
+  border: none;
+  padding: 14px 28px;
+  font-size: 1.1rem;
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+button.comprar:hover {
+  background-color: #b71c1c;
+}
+
+/* Footer */
+footer {
+  background-color: #455457;
+  text-align: center;
+  padding: 15px 10px;
+  font-size: 0.9rem;
+  color: #ccc;
+}
